@@ -25,14 +25,27 @@ export default function LocationSection() {
           {/* Address and Contact Info */}
           <div className="w-full  space-y-4 text-gray-700">
             <h3 className="text-xl font-semibold text-blue-700">Our Address</h3>
-            <p>Awash General Hospital<br />
-               Bole Sub-city, Addis Ababa, Ethiopia<br />
-               Behind XYZ Building</p>
+            <p>
+              Awash General Hospital
+              <br />
+              Adama, Meberate Hayle Behind Dada Mole
+            </p>
 
-            <h4 className="text-lg font-semibold text-blue-700 mt-6">Contact Info</h4>
-            <p><strong>Phone:</strong> +251 9XX XXX XXX</p>
-            <p><strong>Email:</strong> contact@awashgeneralhospital.com</p>
-            <p><strong>Working Hours:</strong> Mon - Sun, 24/7 Emergency Service</p>
+            <h4 className="text-lg font-semibold text-blue-700 mt-6">
+              Contact Info
+            </h4>
+            <p>
+              <strong>Phone:</strong> +251222127617
+            </p>
+            <p>
+              <strong>Phone:</strong> 0912659092
+            </p>
+            <p>
+              <strong>Email:</strong> contact@awashgeneralhospital.com
+            </p>
+            <p>
+              <strong>Working Hours:</strong> Mon - Sun, 24/7 Emergency Service
+            </p>
           </div>
         </div>
       </div>
